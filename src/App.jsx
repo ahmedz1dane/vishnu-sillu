@@ -82,7 +82,7 @@ function App() {
   );
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-rose-50 via-pink-50 to-rose-100 flex items-center justify-center p-4 relative overflow-hidden">
+    <div className="min-h-screen bg-gradient-to-br from-rose-50 via-pink-50 to-rose-100 flex justify-center pt-16 pb-8 px-4 relative overflow-hidden">
       
       {/* Floating hearts background */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
