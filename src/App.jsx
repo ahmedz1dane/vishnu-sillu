@@ -112,7 +112,7 @@ function App() {
           <div className="mb-8">
             <div className="relative inline-block">
               <h1 className="text-5xl md:text-7xl font-light text-rose-800 mb-6" style={{ fontFamily: 'Georgia, serif' }}>
-                Vishnu
+              Vyshnav
               </h1>
               <div className="absolute -top-4 -right-4 text-rose-300 text-2xl animate-spin-slow">✧</div>
             </div>
@@ -120,14 +120,14 @@ function App() {
             <div className="flex items-center justify-center mb-6 group">
               <div className="h-px bg-gradient-to-r from-transparent via-rose-300 to-transparent flex-1 max-w-24 group-hover:max-w-32 transition-all duration-700"></div>
               <span className="text-xl md:text-2xl text-rose-600 mx-8 font-light italic tracking-wide">
-                and
+                weds
               </span>
               <div className="h-px bg-gradient-to-r from-transparent via-rose-300 to-transparent flex-1 max-w-24 group-hover:max-w-32 transition-all duration-700"></div>
             </div>
             
             <div className="relative inline-block">
               <h1 className="text-5xl md:text-7xl font-light text-rose-800" style={{ fontFamily: 'Georgia, serif' }}>
-                Sillu
+              Avani
               </h1>
               <div className="absolute -top-4 -left-4 text-rose-300 text-2xl animate-spin-slow animate-delay-1s">✧</div>
             </div>
